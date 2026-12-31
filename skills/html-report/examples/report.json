@@ -1,0 +1,708 @@
+{
+  "schemaVersion": "2.0",
+  "project": {
+    "name": "Draw Sounds · Research demo",
+    "summary": "Bản minh họa cho ứng dụng sáng tạo âm thanh từ nét vẽ. Toàn bộ dữ liệu là đề xuất, chưa phân tích APK thật.",
+    "updatedAt": "2026-12-30",
+    "goals": [
+      "Tạo bản vẽ tương tác và nghe phản hồi âm thanh.",
+      "Lưu bản nháp, chia sẻ tác phẩm, kiểm chứng trải nghiệm MVP."
+    ],
+    "limitations": [
+      "Không có APK hoặc screenshot thực tế.",
+      "Các API, Firebase event và estimate chỉ là đề xuất minh họa."
+    ]
+  },
+  "competitors": [
+    {
+      "id": "C-01",
+      "title": "Ứng dụng minh họa A",
+      "status": "unknown",
+      "description": "Mẫu ứng dụng vẽ tương tác giả định; chưa có dữ liệu đối thủ.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "technologies": [],
+      "monetization": "Chưa xác minh",
+      "limitations": [
+        "Chưa có APK được cung cấp"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "FEAT-01",
+      "title": "Onboarding",
+      "status": "proposed",
+      "description": "Giới thiệu thao tác vẽ và phản hồi âm thanh.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "priority": "P0",
+      "decision": "new",
+      "roles": [
+        "Android",
+        "iOS",
+        "UI/UX",
+        "QA"
+      ],
+      "competitorIds": [],
+      "businessRules": [
+        "Xác định giới hạn và hành vi trước khi triển khai."
+      ],
+      "edgeCases": [
+        "Không có kết nối",
+        "Người dùng hủy thao tác"
+      ],
+      "acceptanceCriteria": [
+        "Màn hình xử lý trạng thái thành công và lỗi rõ ràng."
+      ]
+    },
+    {
+      "id": "FEAT-02",
+      "title": "Canvas editor",
+      "status": "proposed",
+      "description": "Vẽ trên canvas, undo/redo và lưu bản nháp.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "priority": "P0",
+      "decision": "new",
+      "roles": [
+        "Android",
+        "iOS",
+        "UI/UX",
+        "QA"
+      ],
+      "competitorIds": [],
+      "businessRules": [
+        "Xác định giới hạn và hành vi trước khi triển khai."
+      ],
+      "edgeCases": [
+        "Không có kết nối",
+        "Người dùng hủy thao tác"
+      ],
+      "acceptanceCriteria": [
+        "Màn hình xử lý trạng thái thành công và lỗi rõ ràng."
+      ]
+    },
+    {
+      "id": "FEAT-03",
+      "title": "Kho bản nháp",
+      "status": "proposed",
+      "description": "Mở lại, đổi tên và xóa bản nháp.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "priority": "P0",
+      "decision": "new",
+      "roles": [
+        "Android",
+        "iOS",
+        "QA"
+      ],
+      "competitorIds": [],
+      "businessRules": [
+        "Xác định giới hạn và hành vi trước khi triển khai."
+      ],
+      "edgeCases": [
+        "Không có kết nối",
+        "Người dùng hủy thao tác"
+      ],
+      "acceptanceCriteria": [
+        "Màn hình xử lý trạng thái thành công và lỗi rõ ràng."
+      ]
+    },
+    {
+      "id": "FEAT-04",
+      "title": "Chia sẻ tác phẩm",
+      "status": "proposed",
+      "description": "Xuất nội dung tự tạo theo định dạng đã chọn.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "priority": "P1",
+      "decision": "new",
+      "roles": [
+        "Android",
+        "iOS",
+        "QA"
+      ],
+      "competitorIds": [],
+      "businessRules": [
+        "Xác định giới hạn và hành vi trước khi triển khai."
+      ],
+      "edgeCases": [
+        "Không có kết nối",
+        "Người dùng hủy thao tác"
+      ],
+      "acceptanceCriteria": [
+        "Màn hình xử lý trạng thái thành công và lỗi rõ ràng."
+      ]
+    },
+    {
+      "id": "FEAT-05",
+      "title": "Free / Pro",
+      "status": "proposed",
+      "description": "Đề xuất cấu hình giới hạn và quyền sử dụng.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "priority": "P1",
+      "decision": "new",
+      "roles": [
+        "Android",
+        "iOS",
+        "Backend",
+        "QA"
+      ],
+      "competitorIds": [],
+      "businessRules": [
+        "Xác định giới hạn và hành vi trước khi triển khai."
+      ],
+      "edgeCases": [
+        "Không có kết nối",
+        "Người dùng hủy thao tác"
+      ],
+      "acceptanceCriteria": [
+        "Màn hình xử lý trạng thái thành công và lỗi rõ ràng."
+      ]
+    },
+    {
+      "id": "FEAT-06",
+      "title": "Đồng bộ cài đặt",
+      "status": "proposed",
+      "description": "Lưu cấu hình khi có kết nối và xử lý offline.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "priority": "P2",
+      "decision": "new",
+      "roles": [
+        "Backend",
+        "Android",
+        "iOS",
+        "QA"
+      ],
+      "competitorIds": [],
+      "businessRules": [
+        "Xác định giới hạn và hành vi trước khi triển khai."
+      ],
+      "edgeCases": [
+        "Không có kết nối",
+        "Người dùng hủy thao tác"
+      ],
+      "acceptanceCriteria": [
+        "Màn hình xử lý trạng thái thành công và lỗi rõ ràng."
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "SCR-01",
+      "title": "Onboarding",
+      "status": "proposed",
+      "description": "Đặc tả hành vi đề xuất. Chưa có thiết kế UI được duyệt.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-01"
+      ],
+      "states": [
+        "intro",
+        "completed"
+      ],
+      "actions": [
+        "Tiếp tục",
+        "Bỏ qua"
+      ],
+      "acceptanceCriteria": [
+        "Không mất trạng thái khi chuyển màn hình."
+      ]
+    },
+    {
+      "id": "SCR-02",
+      "title": "Canvas",
+      "status": "proposed",
+      "description": "Đặc tả hành vi đề xuất. Chưa có thiết kế UI được duyệt.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-02"
+      ],
+      "states": [
+        "empty",
+        "editing",
+        "saved",
+        "error"
+      ],
+      "actions": [
+        "Vẽ nét",
+        "Undo/Redo",
+        "Lưu"
+      ],
+      "acceptanceCriteria": [
+        "Không mất trạng thái khi chuyển màn hình."
+      ]
+    },
+    {
+      "id": "SCR-03",
+      "title": "Library",
+      "status": "proposed",
+      "description": "Đặc tả hành vi đề xuất. Chưa có thiết kế UI được duyệt.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-03"
+      ],
+      "states": [
+        "empty",
+        "loaded",
+        "error"
+      ],
+      "actions": [
+        "Mở bản nháp",
+        "Đổi tên",
+        "Xóa"
+      ],
+      "acceptanceCriteria": [
+        "Không mất trạng thái khi chuyển màn hình."
+      ]
+    },
+    {
+      "id": "SCR-04",
+      "title": "Export",
+      "status": "proposed",
+      "description": "Đặc tả hành vi đề xuất. Chưa có thiết kế UI được duyệt.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-04"
+      ],
+      "states": [
+        "ready",
+        "processing",
+        "done",
+        "error"
+      ],
+      "actions": [
+        "Chọn định dạng",
+        "Chia sẻ"
+      ],
+      "acceptanceCriteria": [
+        "Không mất trạng thái khi chuyển màn hình."
+      ]
+    },
+    {
+      "id": "SCR-05",
+      "title": "Paywall",
+      "status": "proposed",
+      "description": "Đặc tả hành vi đề xuất. Chưa có thiết kế UI được duyệt.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-05"
+      ],
+      "states": [
+        "loading",
+        "ready",
+        "error"
+      ],
+      "actions": [
+        "Xem quyền lợi",
+        "Đóng"
+      ],
+      "acceptanceCriteria": [
+        "Không mất trạng thái khi chuyển màn hình."
+      ]
+    },
+    {
+      "id": "SCR-06",
+      "title": "Settings",
+      "status": "proposed",
+      "description": "Đặc tả hành vi đề xuất. Chưa có thiết kế UI được duyệt.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-06"
+      ],
+      "states": [
+        "offline",
+        "synced",
+        "error"
+      ],
+      "actions": [
+        "Đổi tùy chọn",
+        "Retry"
+      ],
+      "acceptanceCriteria": [
+        "Không mất trạng thái khi chuyển màn hình."
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "id": "FLOW-01",
+      "title": "Luồng tạo tác phẩm",
+      "status": "proposed",
+      "description": "Flow đề xuất có nhánh xử lý lưu thất bại.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-02",
+        "FEAT-03"
+      ],
+      "nodes": [
+        {
+          "id": "home",
+          "label": "Trang chủ",
+          "stage": 0,
+          "kind": "start"
+        },
+        {
+          "id": "canvas",
+          "label": "Canvas",
+          "stage": 1,
+          "kind": "action"
+        },
+        {
+          "id": "save",
+          "label": "Lưu thành công?",
+          "stage": 2,
+          "kind": "decision"
+        },
+        {
+          "id": "library",
+          "label": "Kho bản nháp",
+          "stage": 3,
+          "kind": "end"
+        },
+        {
+          "id": "retry",
+          "label": "Báo lỗi / thử lại",
+          "stage": 3,
+          "kind": "error"
+        }
+      ],
+      "edges": [
+        {
+          "from": "home",
+          "to": "canvas",
+          "label": "Tạo mới"
+        },
+        {
+          "from": "canvas",
+          "to": "save",
+          "label": "Lưu"
+        },
+        {
+          "from": "save",
+          "to": "library",
+          "label": "Có"
+        },
+        {
+          "from": "save",
+          "to": "retry",
+          "label": "Không"
+        },
+        {
+          "from": "retry",
+          "to": "canvas",
+          "label": "Sửa hoặc thử lại"
+        }
+      ]
+    }
+  ],
+  "apis": [
+    {
+      "id": "API-01",
+      "title": "Lấy cấu hình quyền sử dụng",
+      "status": "proposed",
+      "description": "Hợp đồng API giả định cho sản phẩm mới.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-05",
+        "FEAT-06"
+      ],
+      "method": "GET",
+      "path": "/api/v1/config",
+      "request": "Không có body; gửi phiên bản ứng dụng.",
+      "response": "Cấu hình tính năng và quota theo quyền.",
+      "errors": [
+        "503 khi không khả dụng; dùng cấu hình cache hợp lệ."
+      ],
+      "auth": "Chờ Tech Lead chốt"
+    }
+  ],
+  "analytics": [
+    {
+      "id": "EVT-01",
+      "title": "onboarding_completed",
+      "status": "proposed",
+      "description": "Event đề xuất, chưa thu thập dữ liệu.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-01"
+      ],
+      "screenIds": [
+        "SCR-01"
+      ],
+      "eventName": "onboarding_completed",
+      "trigger": "Hoàn tất onboarding",
+      "parameters": [
+        {
+          "name": "platform",
+          "type": "string",
+          "example": "android",
+          "description": "Nền tảng ứng dụng, không chứa PII."
+        }
+      ],
+      "purpose": "Đo lường chuyển đổi tương tác và chất lượng trải nghiệm."
+    },
+    {
+      "id": "EVT-02",
+      "title": "canvas_first_stroke",
+      "status": "proposed",
+      "description": "Event đề xuất, chưa thu thập dữ liệu.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-02"
+      ],
+      "screenIds": [
+        "SCR-02"
+      ],
+      "eventName": "canvas_first_stroke",
+      "trigger": "Vẽ nét đầu tiên trong phiên",
+      "parameters": [
+        {
+          "name": "platform",
+          "type": "string",
+          "example": "android",
+          "description": "Nền tảng ứng dụng, không chứa PII."
+        }
+      ],
+      "purpose": "Đo lường chuyển đổi tương tác và chất lượng trải nghiệm."
+    },
+    {
+      "id": "EVT-03",
+      "title": "draft_saved",
+      "status": "proposed",
+      "description": "Event đề xuất, chưa thu thập dữ liệu.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-03"
+      ],
+      "screenIds": [
+        "SCR-03"
+      ],
+      "eventName": "draft_saved",
+      "trigger": "Lưu bản nháp thành công",
+      "parameters": [
+        {
+          "name": "platform",
+          "type": "string",
+          "example": "android",
+          "description": "Nền tảng ứng dụng, không chứa PII."
+        }
+      ],
+      "purpose": "Đo lường chuyển đổi tương tác và chất lượng trải nghiệm."
+    },
+    {
+      "id": "EVT-04",
+      "title": "export_completed",
+      "status": "proposed",
+      "description": "Event đề xuất, chưa thu thập dữ liệu.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-04"
+      ],
+      "screenIds": [
+        "SCR-04"
+      ],
+      "eventName": "export_completed",
+      "trigger": "Xuất thành công",
+      "parameters": [
+        {
+          "name": "platform",
+          "type": "string",
+          "example": "android",
+          "description": "Nền tảng ứng dụng, không chứa PII."
+        }
+      ],
+      "purpose": "Đo lường chuyển đổi tương tác và chất lượng trải nghiệm."
+    }
+  ],
+  "estimates": [
+    {
+      "id": "TASK-01",
+      "title": "UI/UX — Canvas editor",
+      "status": "proposed",
+      "description": "Estimate sơ bộ minh họa.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-02"
+      ],
+      "role": "UI/UX",
+      "hours": 12,
+      "milestone": "MVP",
+      "dependencies": [],
+      "assumptions": [
+        "Yêu cầu được PO chốt trước khi lập kế hoạch chi tiết."
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "TASK-02",
+      "title": "Android — Canvas editor",
+      "status": "proposed",
+      "description": "Estimate sơ bộ minh họa.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-02"
+      ],
+      "role": "Android",
+      "hours": 24,
+      "milestone": "MVP",
+      "dependencies": [
+        "TASK-01"
+      ],
+      "assumptions": [
+        "Yêu cầu được PO chốt trước khi lập kế hoạch chi tiết."
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "TASK-03",
+      "title": "iOS — Canvas editor",
+      "status": "proposed",
+      "description": "Estimate sơ bộ minh họa.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-02"
+      ],
+      "role": "iOS",
+      "hours": 24,
+      "milestone": "MVP",
+      "dependencies": [
+        "TASK-01"
+      ],
+      "assumptions": [
+        "Yêu cầu được PO chốt trước khi lập kế hoạch chi tiết."
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "TASK-04",
+      "title": "Backend — Free / Pro",
+      "status": "proposed",
+      "description": "Estimate sơ bộ minh họa.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-05"
+      ],
+      "role": "Backend",
+      "hours": 8,
+      "milestone": "MVP",
+      "dependencies": [],
+      "assumptions": [
+        "Yêu cầu được PO chốt trước khi lập kế hoạch chi tiết."
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "TASK-05",
+      "title": "QA — Canvas editor",
+      "status": "proposed",
+      "description": "Estimate sơ bộ minh họa.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-02"
+      ],
+      "role": "QA",
+      "hours": 16,
+      "milestone": "MVP",
+      "dependencies": [],
+      "assumptions": [
+        "Yêu cầu được PO chốt trước khi lập kế hoạch chi tiết."
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "TASK-06",
+      "title": "PO — Free / Pro",
+      "status": "proposed",
+      "description": "Estimate sơ bộ minh họa.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "featureIds": [
+        "FEAT-05"
+      ],
+      "role": "PO",
+      "hours": null,
+      "milestone": "MVP",
+      "dependencies": [],
+      "assumptions": [
+        "Yêu cầu được PO chốt trước khi lập kế hoạch chi tiết."
+      ],
+      "confidence": "low"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-01",
+      "title": "Phạm vi Free / Pro",
+      "status": "tbd",
+      "description": "Chốt hạn mức trước khi triển khai.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "owner": "PO",
+      "state": "open",
+      "options": [
+        "Giới hạn số bản nháp",
+        "Giới hạn tính năng export",
+        "Không giới hạn trong MVP"
+      ],
+      "resolution": "Chưa có quyết định."
+    },
+    {
+      "id": "DEC-02",
+      "title": "Lưu trữ local hay cloud",
+      "status": "tbd",
+      "description": "Chốt hướng dữ liệu và đồng bộ.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "owner": "Backend",
+      "state": "open",
+      "options": [
+        "Local-only",
+        "Cloud sync tùy chọn"
+      ],
+      "resolution": "Chưa có quyết định."
+    }
+  ],
+  "resources": [
+    {
+      "id": "RES-01",
+      "title": "Android developer docs",
+      "status": "proposed",
+      "description": "Tham khảo tài liệu nền tảng.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "url": "https://developer.android.com/",
+      "license": "Xem giấy phép tại nguồn"
+    },
+    {
+      "id": "RES-02",
+      "title": "Firebase documentation",
+      "status": "proposed",
+      "description": "Tham khảo analytics và remote config.",
+      "evidenceIds": [],
+      "findingIds": [],
+      "url": "https://firebase.google.com/docs",
+      "license": "Xem giấy phép tại nguồn"
+    }
+  ]
+}
